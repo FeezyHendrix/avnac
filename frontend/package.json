@@ -6,8 +6,8 @@
     "#/*": "./src/*"
   },
   "scripts": {
-    "dev": "node init && vite dev --port 3300",
-    "build": "node init && vite build",
+    "dev": "vite dev --port 3300",
+    "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run"
   },
